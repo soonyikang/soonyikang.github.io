@@ -1,0 +1,4 @@
+Save original images into assets/campus.jpg and assets/portrait.jpg before uploading.
+https://math.kangwon.ac.kr/~sykang/image/main/main_img2.jpg
+https://math.kangwon.ac.kr/~sykang/image/EmbeddedImage.jpg
+Research Group membership is not yet migrated.
