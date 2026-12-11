@@ -30,7 +30,18 @@
 @media(max-width:720px){.rg-grid{grid-template-columns:1fr;} .rg .group-member{padding:16px;} .rg-photo{flex-basis:66px;width:66px;height:82px;} .rg-profile{gap:12px;}}
 
 .rg-photo img[hidden] {display:none;}
-  </style>
+  
+.rg-gallery {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;align-items:start;}
+.rg-gallery figure {margin:0;border:1px solid #dce5ed;border-radius:12px;overflow:hidden;background:white;}
+.rg-gallery img {display:block;width:100%;height:auto;position:static;max-width:100%;}
+.rg-gallery .rg-wide {grid-column:1/-1;}
+.rg-gallery a {display:block;}
+.rg-gallery figcaption strong {color:#203c55;}
+.rg-gallery figcaption {padding:12px 16px;color:#526579;font-size:.9rem;}
+.rg-photo img {z-index:2;display:block;max-width:none;}
+.rg-photo img[hidden] {display:none;}
+@media(max-width:720px){.rg-gallery{grid-template-columns:1fr;}}
+</style>
  </head>
  <body>
   <header>
@@ -76,7 +87,7 @@
      <div class="rg-profile">
       <div aria-hidden="true" class="rg-photo">
        GS
-       <img alt="" loading="lazy" onerror="this.hidden=true" src="photos/gyucheol-shin.jpg"/>
+       <img alt="" loading="lazy" onerror="this.hidden=true" src="gyucheol-shin.jpg"/>
       </div>
       <div class="rg-meta">
        <h3>
@@ -120,7 +131,7 @@
      <div class="rg-profile">
       <div aria-hidden="true" class="rg-photo">
        SK
-       <img alt="" loading="lazy" onerror="this.hidden=true" src="photos/seonkyung-kim.jpg"/>
+       <img alt="" loading="lazy" onerror="this.hidden=true" src="seonkyung-kim.jpg"/>
       </div>
       <div class="rg-meta">
        <h3>
@@ -162,7 +173,7 @@
      <div class="rg-profile">
       <div aria-hidden="true" class="rg-photo">
        CL
-       <img alt="" loading="lazy" onerror="this.hidden=true" src="photos/chanhee-lee.jpg"/>
+       <img alt="" loading="lazy" onerror="this.hidden=true" src="chanhee-lee.jpg"/>
       </div>
       <div class="rg-meta">
        <h3>
@@ -206,7 +217,7 @@
      <div class="rg-profile">
       <div aria-hidden="true" class="rg-photo">
        BK
-       <img alt="" loading="lazy" onerror="this.hidden=true" src="photos/beomjun-kim.jpg"/>
+       <img alt="" loading="lazy" onerror="this.hidden=true" src="beomjun-kim.jpg"/>
       </div>
       <div class="rg-meta">
        <h3>
@@ -226,7 +237,7 @@
      <div class="rg-profile">
       <div aria-hidden="true" class="rg-photo">
        CJ
-       <img alt="" loading="lazy" onerror="this.hidden=true" src="photos/chulhyun-jung.jpg"/>
+       <img alt="" loading="lazy" onerror="this.hidden=true" src="chulhyun-jung.jpg"/>
       </div>
       <div class="rg-meta">
        <h3>
@@ -251,7 +262,7 @@
      <div class="rg-profile">
       <div aria-hidden="true" class="rg-photo">
        JY
-       <img alt="" loading="lazy" onerror="this.hidden=true" src="photos/jaeyeong-yoo.jpg"/>
+       <img alt="" loading="lazy" onerror="this.hidden=true" src="jaeyeong-yoo.jpg"/>
       </div>
       <div class="rg-meta">
        <div class="rg-year">
@@ -302,7 +313,7 @@
      <div class="rg-profile">
       <div aria-hidden="true" class="rg-photo">
        HC
-       <img alt="" loading="lazy" onerror="this.hidden=true" src="photos/haein-cho.jpg"/>
+       <img alt="" loading="lazy" onerror="this.hidden=true" src="haein-cho.jpg"/>
       </div>
       <div class="rg-meta">
        <div class="rg-year">
@@ -346,7 +357,7 @@
      <div class="rg-profile">
       <div aria-hidden="true" class="rg-photo">
        YHK
-       <img alt="" loading="lazy" onerror="this.hidden=true" src="photos/young-hyuen-kim.jpg"/>
+       <img src="young-hyuen-kim.jpg" alt="" onerror="this.hidden=true">
       </div>
       <div class="rg-meta">
        <div class="rg-year">
@@ -387,7 +398,7 @@
      <div class="rg-profile">
       <div aria-hidden="true" class="rg-photo">
        EYP
-       <img alt="" loading="lazy" onerror="this.hidden=true" src="photos/eun-young-park.jpg"/>
+       <img src="eun-young-park.jpg" alt="" onerror="this.hidden=true">
       </div>
       <div class="rg-meta">
        <div class="rg-year">
@@ -428,7 +439,7 @@
      <div class="rg-profile">
       <div aria-hidden="true" class="rg-photo">
        KK
-       <img alt="" loading="lazy" onerror="this.hidden=true" src="photos/keunsang-kim.jpg"/>
+       <img src="keunsang-kim.jpg" alt="" onerror="this.hidden=true">
       </div>
       <div class="rg-meta">
        <div class="rg-year">
@@ -459,7 +470,7 @@
      <div class="rg-profile">
       <div aria-hidden="true" class="rg-photo">
        PT
-       <img alt="" loading="lazy" onerror="this.hidden=true" src="photos/puma-teuma.jpg"/>
+       <img src="puma-teuma.jpg" alt="" onerror="this.hidden=true">
       </div>
       <div class="rg-meta">
        <div class="rg-year">
@@ -486,6 +497,39 @@
      </p>
     </section>
    </div>
+  
+    <!-- Research Group Memories -->
+    <h2>Research Group Memories</h2>
+    <div class="rg-gallery">
+        <figure>
+            <a href="group-algeria-1.jpg" target="_blank" rel="noopener"><img src="group-algeria-1.jpg" alt="With Puma Teuma, Keunsang Kim and Eun Young Park in Algeria" loading="lazy"></a>
+            <figcaption><strong>May 30, 2016</strong><br>With Puma Teuma, Keunsang Kim and Eun Young Park in Algeria</figcaption>
+        </figure>
+        <figure>
+            <a href="group-algeria-2.jpg" target="_blank" rel="noopener"><img src="group-algeria-2.jpg" alt="With Eun Young Park in Algeria" loading="lazy"></a>
+            <figcaption><strong>May 30, 2016</strong><br>With Eun Young Park in Algeria</figcaption>
+        </figure>
+        <figure>
+            <a href="group-graduation-teuma.jpg" target="_blank" rel="noopener"><img src="group-graduation-teuma.jpg" alt="Puma Teuma’s graduation" loading="lazy"></a>
+            <figcaption><strong>February 2017</strong><br>Puma Teuma’s graduation</figcaption>
+        </figure>
+        <figure>
+            <a href="group-graduation-kim-park.jpg" target="_blank" rel="noopener"><img src="group-graduation-kim-park.jpg" alt="Graduation of Keunsang Kim and Eun Young Park" loading="lazy"></a>
+            <figcaption><strong>February 22, 2018</strong><br>Graduation of Keunsang Kim and Eun Young Park</figcaption>
+        </figure>
+        <figure>
+            <a href="group-graduation-young-hyuen.jpg" target="_blank" rel="noopener"><img src="group-graduation-young-hyuen.jpg" alt="Celebrating Young Hyuen Kim’s graduation" loading="lazy"></a>
+            <figcaption><strong>February 17, 2021</strong><br>Celebrating Young Hyuen Kim’s graduation</figcaption>
+        </figure>
+        <figure>
+            <a href="group-defense-haein.jpg" target="_blank" rel="noopener"><img src="group-defense-haein.jpg" alt="Celebrating Haein Cho’s thesis defense" loading="lazy"></a>
+            <figcaption><strong>June 9, 2022</strong><br>Celebrating Haein Cho’s thesis defense</figcaption>
+        </figure>
+        <figure class="rg-wide">
+            <a href="group-defense-friends.jpg" target="_blank" rel="noopener"><img src="group-defense-friends.jpg" alt="Haein Cho, Suyeon Son and Eun Young Park" loading="lazy"></a>
+            <figcaption><strong>June 9, 2022</strong><br>Haein Cho, Suyeon Son and Eun Young Park</figcaption>
+        </figure>
+    </div>
   </main>
   <footer>
    Soon-Yi Kang · Kangwon National University
